@@ -1,0 +1,86 @@
+.app-toast {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 9999;
+    width: min(360px, calc(100vw - 32px));
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 10px 12px;
+    border: 1px solid #2f2f2f;
+    border-radius: 8px;
+    background: #171717;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+}
+
+.app-toast-icon {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #282828;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.app-toast-message {
+    min-width: 0;
+    flex: 1;
+    color: #f5f5f5;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.app-toast-close {
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border: 0;
+    background: transparent;
+    color: #8f8f8f;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.app-toast-close:hover {
+    color: #ffffff;
+}
+
+.app-toast-success .app-toast-icon {
+    background: #334236;
+    color: #b9d1bd;
+}
+
+.app-toast-error .app-toast-icon {
+    background: #493333;
+    color: #ddb6b6;
+}
+
+.app-toast-warning .app-toast-icon {
+    background: #493f2e;
+    color: #d8c49a;
+}
+
+.app-toast-info .app-toast-icon {
+    background: #343d49;
+    color: #b9c7d6;
+}
+
+@media (max-width: 520px) {
+    .app-toast {
+        right: 16px;
+        bottom: 16px;
+        left: 16px;
+        width: auto;
+    }
+}
